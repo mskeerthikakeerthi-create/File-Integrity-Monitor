@@ -1,0 +1,3 @@
+This is a test file
+Open new file
+1 file opened 
